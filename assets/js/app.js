@@ -24,7 +24,7 @@ function snackbar(msg, icon) {
 function createCards(arr) {
     let result = "";
     for (let i = arr.length - 1; i >= 0; i--) {
-        result += `<div class="col-md-4 mb-4" id="${arr[i].id}">
+        result += `<div class="col-12 col-md-4 mb-4" id="${arr[i].id}">
       <div class="card h-100" data-userid="${arr.userId}">
         <div class="card-header">
           <h3>${arr[i].title}</h3>
@@ -100,7 +100,7 @@ function onpost(eve) {
             console.log(data);
             postform.reset();
             let col = document.createElement("div");
-            col.className = "col-md-4 mb-4"
+            col.className = "col-12 col-md-4 mb-4"
             col.id = data.id;
             col.innerHTML = `<div class="card h-100" data-userid="${data.userId}">
         <div class="card-header">
